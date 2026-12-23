@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Émile Martin — Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== BARRE DE NAVIGATION ===================== -->
+    <nav class="nav">
+        <a href="#accueil" class="nav-nom">Émile Martin</a>
+        <div class="nav-liens">
+            <a href="#parcours">Parcours</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ===================== ACCUEIL (HERO) ===================== -->
+    <header class="hero" id="accueil">
+        <div class="hero-contenu">
+            <p class="surtitre">Élève ingénieur · Systèmes embarqués &amp; IA</p>
+            <h1>Émile Martin</h1>
+            <p class="sous-titre">
+                Étudiant en école d'ingénieur à IMT Mines Alès, passionné par
+                l'intelligence artificielle, la robotique et les systèmes
+                embarqués. Je conçois des projets qui mêlent traitement du signal,
+                deep learning et applications concrètes.
+            </p>
+                        <div class="hero-boutons">
+                <a href="#projets" class="bouton bouton-plein">Voir mes projets</a>
+                <a href="cv.pdf" target="_blank" class="bouton bouton-vide">Consulter mon CV</a>
+                <a href="#contact" class="bouton bouton-vide">Me contacter</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== PARCOURS ===================== -->
+    <section class="bloc apparait" id="parcours">
+        <h2>Parcours</h2>
+        <p>
+            J'ai réalisé une classe préparartoire MPSI/PSI* au lycée Pothiers (Orléans).
+            Actuellement élève ingénieur à <strong>IMT Mines Alès</strong>, dans le
+            département <strong>PRISM</strong> (systèmes embarqués et mécatronique).
+            Ma formation allie l'électronique, la mécanique, l'informatique et l'intelligence artificielle.
+        </p>
+
+        <div class="timeline">
+            <div class="etape-parcours">
+                <div class="etape-date">2025 – 2027</div>
+                <div class="etape-contenu">
+                    <h3>IMT Mines Alès — Département PRISM</h3>
+                    <p>
+                        Cycle ingénieur GPA 3,75 / 4 (top 10%)
+                    </p>
+                </div>
+            </div>
+
+            <div class="etape-parcours">
+                <div class="etape-date">Double diplôme</div>
+                <div class="etape-contenu">
+                    <h3>Projet d'études aux États-Unis (2028-2029)</h3>
+                    <p>
+                        Master of Science in Computer Science, Georgia Tech University, Atlanta
+                        Afin de suivre une formation exigeante en Machine Learning & Computational Perception
+                    </p>
+                </div>
+            </div>
+
+            <div class="etape-parcours">
+                <div class="etape-date">Expérience</div>
+                <div class="etape-contenu">
+                    <h3>Préfecture maritime : Data &amp; automatisation</h3>
+                    <p>
+                        Traitement de données SITREP (incidents et sauvetages en
+                        Méditerranée) : cartographies et statistiques automatisées
+                        pour l'aide à la décision.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== COMPÉTENCES / APPÉTENCES ===================== -->
+    <section class="bloc apparait" id="competences">
+        <h2>Compétences &amp; appétences</h2>
+        <p>
+            Ce qui m'anime : comprendre en profondeur ce que je construis, du
+            capteur jusqu'au modèle. Je cherche des projets à la croisée du
+            matériel et de l'intelligence artificielle.
+        </p>
+
+        <div class="grille-competences">
+            <div class="carte-comp">
+                <h3>Intelligence artificielle</h3>
+                <p>Deep learning, réseaux convolutifs, PyTorch, traitement du signal audio, interprétabilité.</p>
+            </div>
+            <div class="carte-comp">
+                <h3>Systèmes embarqués</h3>
+                <p>Microcontrôleurs, électronique, mécatronique, prototypage, informatique industrielle.</p>
+            </div>
+            <div class="carte-comp">
+                <h3>Data &amp; programmation</h3>
+                <p>Python, analyse de données, modèles de ML.</p>
+            </div>
+            <div class="carte-comp">
+                <h3>Domaines visés</h3>
+                <p>Robotique, défense, naval, détection sous-marine, systèmes autonomes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJETS ===================== -->
+    <section class="bloc apparait" id="projets">
+        <h2>Projets</h2>
+        <p>
+            Une sélection de projets personnels. Le premier d'une série que
+            j'enrichirai au fil de mes travaux.
+        </p>
+
+        <div class="grille-projets">
+            <a href="https://emilem-martin.github.io/classifieur_sons_web/" target="_blank" class="carte-projet">
+                <span class="projet-tag">Deep learning · Bioacoustique</span>
+                <h3>Classifieur de sons marins</h3>
+                <p>
+                    Un réseau de neurones qui reconnaît 21 espèces de mammifères
+                    marins à partir de leur chant. Spectrogrammes, CNN,
+                    interprétabilité et analyse honnête des limites.
+                </p>
+                <span class="projet-lien">Voir le projet →</span>
+            </a>
+
+            <a href="https://github.com/emile-martin/tennis_predictor" target="_blank" class="carte-projet">
+                <span class="projet-tag">Data science · Modélisation</span>
+                <h3>Prédicteur de matchs de tennis</h3>
+                <p>
+                    Modèle de prédiction (Elo, gradient boosting) confronté aux
+                    cotes des bookmakers. Une étude honnête sur l'efficience du
+                    marché des paris.
+                </p>
+                <span class="projet-lien">Voir le code →</span>
+            </a>
+
+            <div class="carte-projet carte-projet-vide">
+                <span class="projet-tag">À venir</span>
+                <h3>Prochain projet</h3>
+                <p>
+                    D'autres travaux en robotique, systèmes embarqués et IA
+                    viendront compléter cette série.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="bloc apparait" id="contact">
+        <h2>Contact</h2>
+        <p>
+            Ouvert aux opportunités de stage (6 mois) en robotique, systèmes embarqués et
+            intelligence artificielle. N'hésitez pas à me contacter.
+        </p>
+
+        <div class="contact-liens">
+            <a href="mailto:emile.mrtn1@gmail.com">emile.mrtn1@gmail.com</a>
+            <a href="https://github.com/emile-martin" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/émile-martin-6461b5378" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer class="pied">
+        <p>Émile Martin — IMT Mines Alès · Systèmes embarqués &amp; mécatronique</p>
+    </footer>
+
+    <script src="apparition.js"></script>
+</body>
+</html>
